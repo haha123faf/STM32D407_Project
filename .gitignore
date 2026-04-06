@@ -1,0 +1,12 @@
+Debug/
+settings/
+BrowseInfo/
+*.o
+*.obj
+*.out
+*.d
+*.dep
+*.log
+*.map
+*.tmp
+*.bak
